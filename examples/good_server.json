@@ -1,0 +1,23 @@
+{
+  "tools": [
+    {
+      "name": "get_repository_issues",
+      "description": "Fetch open GitHub issues for a given owner and repository name.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "owner": {
+            "type": "string",
+            "description": "GitHub organization or username."
+          },
+          "repo": {
+            "type": "string",
+            "description": "Target repository name."
+          }
+        },
+        "required": ["owner", "repo"]
+      }
+    }
+  ]
+}
